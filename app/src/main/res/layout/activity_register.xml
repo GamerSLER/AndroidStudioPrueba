@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Register">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/GuideLh1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.15"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/GuideLv1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.1"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/GuideLv2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.9"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/GuideLv3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.48"
+        />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/GuideLv4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.52"
+        />
+
+    <ImageView
+        android:id="@+id/RegisterLogo"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:src="@drawable/cactus_icon"
+        app:layout_constraintTop_toTopOf="@+id/GuideLh1"
+        app:layout_constraintRight_toLeftOf="@+id/GuideLv2"
+        app:layout_constraintLeft_toRightOf="@+id/GuideLv1"
+        />
+
+    <TextView
+        android:id="@+id/TextoRegisterTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cactus"
+        android:fontFamily="@font/cactusregular"
+        app:layout_constraintTop_toBottomOf="@+id/RegisterLogo"
+        app:layout_constraintRight_toLeftOf="@id/GuideLv2"
+        app:layout_constraintLeft_toRightOf="@id/GuideLv1"
+        android:layout_marginTop="10dp"
+        android:textSize="45sp"
+        />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/TextoInputNombre"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        app:layout_constraintTop_toBottomOf="@id/TextoRegisterTV"
+        app:layout_constraintLeft_toRightOf="@+id/GuideLv1"
+        app:layout_constraintRight_toLeftOf="@id/GuideLv3"
+        android:layout_marginTop="25dp"
+        app:startIconDrawable="@drawable/baseline_person_24"
+        >
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Nombres"
+            >
+        </EditText>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/TextoInputApellidos"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="25dp"
+        app:layout_constraintTop_toBottomOf="@id/TextoRegisterTV"
+        app:layout_constraintLeft_toRightOf="@id/GuideLv4"
+        app:layout_constraintRight_toLeftOf="@id/GuideLv2"
+        app:startIconDrawable="@drawable/baseline_person_24">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Apellidos" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/TextoInputCorreo"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="25dp"
+        app:layout_constraintTop_toBottomOf="@+id/TextoInputNombre"
+        app:layout_constraintLeft_toRightOf="@id/GuideLv1"
+        app:layout_constraintRight_toLeftOf="@id/GuideLv2"
+        app:startIconDrawable="@drawable/baseline_email_24"
+        app:errorEnabled="false">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Correo Electrónico"
+        ></EditText>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/TextoInputContraseña"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        app:passwordToggleEnabled="true"
+        android:layout_marginTop="25dp"
+        app:layout_constraintTop_toBottomOf="@id/TextoInputCorreo"
+        app:layout_constraintLeft_toRightOf="@id/GuideLv1"
+        app:layout_constraintRight_toLeftOf="@id/GuideLv2"
+        app:startIconDrawable="@drawable/baseline_lock_24"
+        >
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Contraseña"
+            android:password="true"
+            ></EditText>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/TextoInputConfirmarContraseña"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        app:passwordToggleEnabled="true"
+        android:layout_marginTop="25dp"
+        app:layout_constraintTop_toBottomOf="@id/TextoInputContraseña"
+        app:layout_constraintLeft_toRightOf="@id/GuideLv1"
+        app:layout_constraintRight_toLeftOf="@id/GuideLv2"
+        app:startIconDrawable="@drawable/baseline_lock_24">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Confirmar contraseña"
+            android:password="true"
+            ></EditText>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/ButtonRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        app:layout_constraintTop_toBottomOf="@id/TextoInputConfirmarContraseña"
+        app:layout_constraintRight_toLeftOf="@+id/GuideLv2"
+        app:layout_constraintLeft_toRightOf="@id/GuideLv1"
+        android:text="Enviar"
+        />
+
+    <TextView
+        android:id="@+id/TextIniciarSesion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Iniciar sesion"
+        android:textSize="20sp"
+        android:textColor="@color/verde_turqueza_oscuro"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/ButtonRegister"
+        app:layout_constraintRight_toLeftOf="@+id/GuideLv2"
+        app:layout_constraintLeft_toRightOf="@+id/GuideLv1"
+        />
+</androidx.constraintlayout.widget.ConstraintLayout>
